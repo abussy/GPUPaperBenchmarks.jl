@@ -1,0 +1,563 @@
+┌ Info: Threading setup: 
+│   Threads.nthreads() = 1
+│   n_DFTK = 1
+│   n_fft = 1
+└   n_blas = 1
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+n     Energy            log10(ΔE)   log10(Δρ)   Diag   Δtime 
+---   ---------------   ---------   ---------   ----   ------
+  1   -1466.735903241                   -0.12   16.0    49.8s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+  2   -1468.104252952        0.14       -0.45    2.0    11.5s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+  3   -1468.236673389       -0.88       -0.57    4.0    6.26s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+  4   -1468.340453326       -0.98       -0.72    5.0    6.94s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+  5   -1468.388430463       -1.32       -0.85    2.0    5.27s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+  6   -1468.426816671       -1.42       -1.05    3.0    4.57s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+  7   -1468.447849750       -1.68       -1.43    2.0    5.40s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+  8   -1468.448933349       -2.97       -1.47    1.0    4.32s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+  9   -1468.452466269       -2.45       -2.00    2.0    5.26s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 10   -1468.452855378       -3.41       -2.40    3.0    4.63s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 11   -1468.452946160       -4.04       -2.80    3.0    5.41s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 12   -1468.452951745       -5.25       -2.75    3.0    4.77s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 13   -1468.452952150       -6.39       -2.69    1.0    5.15s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 14   -1468.452952678       -6.28       -2.72    1.0    4.56s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 15   -1468.452951404   +   -5.89       -2.73    1.0    5.16s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 16   -1468.452950405   +   -6.00       -2.69    1.0    4.56s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 17   -1468.452950773       -6.43       -2.72    1.0    4.35s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 18   -1468.452951677       -6.04       -2.78    1.0    5.33s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 19   -1468.452954288       -5.58       -3.22    1.0    4.37s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 20   -1468.452954975       -6.16       -3.63    2.0    5.48s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 21   -1468.452955124       -6.83       -3.90    3.0    4.56s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 22   -1468.452955110   +   -7.85       -3.74    2.0    5.55s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 23   -1468.452955150       -7.40       -3.96    2.0    4.53s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 24   -1468.452955159       -8.03       -4.20    1.0    5.26s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 25   -1468.452955165       -8.27       -4.52    1.0    4.47s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 26   -1468.452955167       -8.59       -4.58    3.0    5.73s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 27   -1468.452955168       -9.09       -4.58    1.0    4.43s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 28   -1468.452955169       -8.83       -4.62    1.0    5.28s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 29   -1468.452955171       -8.90       -4.66    1.0    4.47s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 30   -1468.452955172       -8.92       -4.69    1.0    5.36s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 31   -1468.452955175       -8.55       -4.77    2.0    4.46s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 32   -1468.452955177       -8.63       -4.85    2.0    5.38s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 33   -1468.452955179       -8.75       -4.95    2.0    4.59s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 34   -1468.452955179       -9.64       -4.97    1.0    5.37s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 35   -1468.452955179       -9.49       -5.01    1.0    4.41s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 36   -1468.452955181       -8.77       -5.37    3.0    5.55s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 37   -1468.452955181      -10.33       -5.37    2.0    4.62s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 38   -1468.452955181   +  -11.39       -5.37    1.0    5.30s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 39   -1468.452955181      -10.06       -5.46    2.0    4.53s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 40   -1468.452955181       -9.97       -5.82    2.0    5.38s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 41   -1468.452955181      -10.65       -5.98    3.0    4.97s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 42   -1468.452955181      -11.26       -6.19    2.0    5.38s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 43   -1468.452955181      -12.04       -6.19    2.0    4.59s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 44   -1468.452955181      -11.56       -6.36    2.0    5.35s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 45   -1468.452955181      -11.64       -6.39    2.0    4.59s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 46   -1468.452955181   +  -12.34       -6.41    1.0    5.23s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 47   -1468.452955181      -12.04       -6.46    2.0    4.56s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 48   -1468.452955181      -11.94       -6.55    1.0    5.28s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 49   -1468.452955181      -12.17       -6.66    2.0    4.60s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 50   -1468.452955181   +    -Inf       -6.78    2.0    5.31s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 51   -1468.452955181      -12.34       -6.86    2.0    4.59s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 52   -1468.452955181   +  -12.34       -6.93    1.0    5.22s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 53   -1468.452955181   +    -Inf       -7.08    2.0    4.62s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 54   -1468.452955181      -12.64       -7.25    2.0    5.62s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 55   -1468.452955181   +    -Inf       -7.41    2.0    4.59s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 56   -1468.452955181      -12.34       -7.61    2.0    5.63s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 57   -1468.452955181      -12.64       -7.88    2.0    4.59s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 58   -1468.452955181   +  -12.34       -8.49    3.0    5.69s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+Solving response problem
+Iter  Restart  Krydim  log10(res)  avg(CG)  Δtime   Comment
+----  -------  ------  ----------  -------  ------  ---------------
+                                      38.0   12.0s  Non-interacting
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+   1        0       1        0.88     33.0   28.5s  
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+   2        0       2        0.31     31.0   8.62s  
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+   3        0       3       -0.05     29.0   7.39s  
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+   4        0       4       -0.71     27.0   8.10s  
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+   5        0       5       -1.42     25.0   7.70s  
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+   6        0       6       -2.09     22.0   6.72s  
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+   7        0       7       -3.08     19.0   7.38s  
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+   8        0       8       -4.09     17.0   6.92s  
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+   9        0       9       -4.86     13.0   5.77s  
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+  10        0      10       -5.82     10.0   6.13s  
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+  11        0      11       -6.50      6.0   5.72s  
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+  12        0      12       -7.56      3.0   4.76s  
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+  13        0      13       -9.07      1.0   5.42s  
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+  14        1       1       -7.89     38.0   13.9s  Restart
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+  15        1       2       -8.27      6.0   5.79s  
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+  16        1       3       -8.97      5.0   5.69s  
+                                      37.0   8.83s  Final orbitals
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+n     Energy            log10(ΔE)   log10(Δρ)   Diag   Δtime 
+---   ---------------   ---------   ---------   ----   ------
+  1   -1466.734148904                   -0.12   15.0    9.20s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+  2   -1468.103496911        0.14       -0.45    2.0    4.51s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+  3   -1468.237040789       -0.87       -0.57    5.0    4.70s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+  4   -1468.341713965       -0.98       -0.73    4.0    5.53s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+  5   -1468.388493488       -1.33       -0.85    2.0    4.26s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+  6   -1468.426560093       -1.42       -1.04    3.0    5.27s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+  7   -1468.447913985       -1.67       -1.43    2.0    4.52s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+  8   -1468.449080712       -2.93       -1.48    1.0    4.18s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+  9   -1468.452532301       -2.46       -2.04    2.0    5.41s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 10   -1468.452858066       -3.49       -2.39    3.0    4.34s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 11   -1468.452946702       -4.05       -2.65    3.0    5.34s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 12   -1468.452950208       -5.46       -2.60    2.0    4.66s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 13   -1468.452949013   +   -5.92       -2.56    1.0    4.21s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 14   -1468.452950282       -5.90       -2.62    1.0    5.24s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 15   -1468.452949483   +   -6.10       -2.64    1.0    4.33s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 16   -1468.452949034   +   -6.35       -2.64    1.0    5.25s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 17   -1468.452948597   +   -6.36       -2.63    1.0    4.37s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 18   -1468.452947895   +   -6.15       -2.62    1.0    5.30s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 19   -1468.452947427   +   -6.33       -2.58    1.0    4.28s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 20   -1468.452945728   +   -5.77       -2.56    1.0    5.14s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 21   -1468.452946752       -5.99       -2.57    1.0    4.56s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 22   -1468.452946685   +   -7.17       -2.57    1.0    4.24s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 23   -1468.452954017       -5.13       -3.08    1.0    5.25s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 24   -1468.452954177       -6.80       -3.16    1.0    4.38s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 25   -1468.452954323       -6.84       -3.20    1.0    5.27s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 26   -1468.452954508       -6.73       -3.34    1.0    4.30s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 27   -1468.452954785       -6.56       -3.47    1.0    5.12s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 28   -1468.452955054       -6.57       -3.85    1.0    4.52s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 29   -1468.452955154       -7.00       -4.33    2.0    4.34s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 30   -1468.452955159       -8.29       -4.28    3.0    5.60s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 31   -1468.452955158   +   -8.90       -4.20    1.0    4.36s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 32   -1468.452955155   +   -8.57       -4.13    1.0    5.28s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 33   -1468.452955159       -8.45       -4.17    1.0    4.28s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 34   -1468.452955170       -7.95       -4.54    1.0    4.29s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 35   -1468.452955172       -8.73       -4.60    1.0    5.32s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 36   -1468.452955172       -9.21       -4.62    1.0    5.16s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 37   -1468.452955174       -8.76       -4.71    1.0    4.45s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 38   -1468.452955175       -9.03       -4.75    1.0    5.16s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 39   -1468.452955176       -9.03       -4.79    2.0    4.55s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 40   -1468.452955177       -9.11       -4.82    1.0    4.23s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 41   -1468.452955178       -8.74       -4.92    2.0    5.46s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 42   -1468.452955180       -8.86       -5.11    2.0    4.40s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 43   -1468.452955181       -8.98       -5.31    2.0    5.68s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 44   -1468.452955181       -9.51       -5.59    2.0    4.75s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 45   -1468.452955181      -10.40       -5.70    2.0    5.37s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 46   -1468.452955181      -10.18       -5.87    2.0    4.48s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 47   -1468.452955181      -11.20       -5.90    1.0    5.11s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 48   -1468.452955181      -10.90       -5.97    2.0    4.59s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 49   -1468.452955181      -10.93       -6.04    2.0    4.28s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 50   -1468.452955181      -10.96       -6.12    2.0    5.41s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 51   -1468.452955181      -10.84       -6.39    4.0    4.65s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 52   -1468.452955181      -11.30       -6.48    3.0    5.81s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 53   -1468.452955181   +  -12.34       -6.50    1.0    4.30s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 54   -1468.452955181      -12.34       -6.63    2.0    5.21s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 55   -1468.452955181      -11.87       -7.10    3.0    4.78s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 56   -1468.452955181      -12.04       -7.27    3.0    4.90s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 57   -1468.452955181      -12.64       -7.49    2.0    5.41s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+ 58   -1468.452955181   +  -12.64       -8.08    3.0    4.90s
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+Solving response problem
+Iter  Restart  Krydim  log10(res)  avg(CG)  Δtime   Comment
+----  -------  ------  ----------  -------  ------  ---------------
+                                      37.0   4.01s  Non-interacting
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+   1        0       1        0.88     32.0   8.71s  
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+   2        0       2        0.31     29.0   8.25s  
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+   3        0       3       -0.05     27.0   7.21s  
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+   4        0       4       -0.71     25.0   7.89s  
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+   5        0       5       -1.42     23.0   7.62s  
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+   6        0       6       -2.09     21.0   6.65s  
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+   7        0       7       -3.08     18.0   7.19s  
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+   8        0       8       -4.09     16.0   6.83s  
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+   9        0       9       -4.86     12.0   5.50s  
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+  10        0      10       -5.82      8.0   5.95s  
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+  11        0      11       -6.49      4.0   5.57s  
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+  12        0      12       -7.52      1.0   4.43s  
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+  13        0      13       -9.25      1.0   5.27s  
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+  14        1       1       -7.25     37.0   13.4s  Restart
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+  15        1       2       -7.62      7.0   5.86s  
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+  16        1       3       -8.19      6.0   4.90s  
+                                      36.0   8.94s  Final orbitals
+[ Info: Stopped global hostcall: `malloc_hostcall`.
+428.527377 seconds (3.68 G allocations: 181.292 GiB, 13.56% gc time, 0.00% compilation time: 100% of which was recompilation)
+a0(PBE)          = 20.217835 bohr
+a0(PBEsol)       = 19.807628 bohr
+Extrapolatied a0 = 19.948998 bohr
+DFTK.timer = ──────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                             Time                    Allocations      
+                                                    ───────────────────────   ────────────────────────
+                 Tot / % measured:                        429s /  99.9%            181GiB / 100.0%    
+
+Section                                     ncalls     time    %tot     avg     alloc    %tot      avg
+──────────────────────────────────────────────────────────────────────────────────────────────────────
+self_consistent_field ForwardDiff                1     423s   98.8%    423s    179GiB   99.0%   179GiB
+  self_consistent_field                          1     289s   67.4%    289s    136GiB   74.8%   136GiB
+    energy_hamiltonian                          59     219s   51.1%   3.71s    116GiB   64.2%  1.97GiB
+      ene_ops                                   59     219s   51.1%   3.71s    116GiB   64.2%  1.97GiB
+        ene_ops: xc                             59     218s   50.9%   3.70s    116GiB   64.2%  1.97GiB
+        ene_ops: nonlocal                       59    507ms    0.1%  8.60ms   1.67MiB    0.0%  29.0KiB
+        ene_ops: hartree                        59    228ms    0.1%  3.87ms   1.77MiB    0.0%  30.8KiB
+        ene_ops: local                          59    209ms    0.0%  3.54ms   1.07MiB    0.0%  18.5KiB
+        ene_ops: kinetic                        59   94.5ms    0.0%  1.60ms   1.59MiB    0.0%  27.7KiB
+    lobpcg_hyper                                58    30.2s    7.1%   521ms    757MiB    0.4%  13.1MiB
+      rayleigh_ritz                            116    12.6s    2.9%   109ms   3.51MiB    0.0%  31.0KiB
+      ortho! X vs Y                            116    4.50s    1.0%  38.8ms    199MiB    0.1%  1.72MiB
+        ortho!                                 232    2.30s    0.5%  9.91ms    190MiB    0.1%   841KiB
+      matvec                                   174    3.22s    0.8%  18.5ms    443MiB    0.2%  2.55MiB
+        DftHamiltonian multiplication          174    3.22s    0.8%  18.5ms    443MiB    0.2%  2.55MiB
+          local                              32.1k    3.13s    0.7%  97.4μs    439MiB    0.2%  14.0KiB
+          nonlocal                             174   59.4ms    0.0%   341μs   2.25MiB    0.0%  13.2KiB
+      Update residuals                         174    3.21s    0.7%  18.4ms   2.61MiB    0.0%  15.4KiB
+      ortho!                                    58    625ms    0.1%  10.8ms   45.5MiB    0.0%   803KiB
+      get new P                                 58    269ms    0.1%  4.64ms   36.6MiB    0.0%   646KiB
+        ortho!                                  58    261ms    0.1%  4.50ms   36.1MiB    0.0%   638KiB
+      preconditioning                          174    133ms    0.0%   764μs   3.87MiB    0.0%  22.8KiB
+    energy                                      58    26.1s    6.1%   451ms   18.0GiB    9.9%   317MiB
+      energy: xc                                58    25.1s    5.9%   433ms   18.0GiB    9.9%   317MiB
+      ene_ops: nonlocal                         58    502ms    0.1%  8.65ms   1.67MiB    0.0%  29.5KiB
+      ene_ops: hartree                          58    224ms    0.1%  3.87ms   1.74MiB    0.0%  30.8KiB
+      ene_ops: local                            58    207ms    0.0%  3.58ms   1.05MiB    0.0%  18.5KiB
+      ene_ops: kinetic                          58   95.6ms    0.0%  1.65ms   1.59MiB    0.0%  28.1KiB
+    χ0Mixing                                    58    6.44s    1.5%   111ms    168MiB    0.1%  2.89MiB
+      compute_density                           58    4.05s    0.9%  69.9ms    135MiB    0.1%  2.33MiB
+        symmetrize_ρ                            58    129ms    0.0%  2.23ms   3.00MiB    0.0%  53.0KiB
+    compute_density                             58    3.90s    0.9%  67.2ms    127MiB    0.1%  2.19MiB
+      symmetrize_ρ                              58    125ms    0.0%  2.15ms   3.00MiB    0.0%  53.0KiB
+    Anderson acceleration                       57    2.70s    0.6%  47.3ms   5.06MiB    0.0%  91.0KiB
+    ortho_qr                                     1   22.4ms    0.0%  22.4ms   25.5KiB    0.0%  25.5KiB
+  solve_ΩplusK_split                             1     124s   29.0%    124s   39.4GiB   21.7%  39.4GiB
+    inexact_gmres!                               1     111s   25.9%    111s   37.1GiB   20.5%  37.1GiB
+      DielectricAdjoint                         17     111s   25.9%   6.52s   37.1GiB   20.5%  2.18GiB
+        apply_kernel                            17    79.2s   18.5%   4.66s   36.4GiB   20.1%  2.14GiB
+        apply_χ0_4P                             17    28.2s    6.6%   1.66s    616MiB    0.3%  36.2MiB
+          mul_masked!                          250    3.94s    0.9%  15.7ms    529MiB    0.3%  2.12MiB
+            DftHamiltonian multiplication      250    3.78s    0.9%  15.1ms    521MiB    0.3%  2.08MiB
+              local                          37.7k    3.66s    0.9%  97.0μs    516MiB    0.3%  14.0KiB
+              nonlocal                         250   88.6ms    0.0%   355μs   3.23MiB    0.0%  13.2KiB
+          R_ldiv!                              267    310ms    0.1%  1.16ms   4.24MiB    0.0%  16.3KiB
+          DftHamiltonian multiplication         17    308ms    0.1%  18.1ms   43.1MiB    0.0%  2.54MiB
+            local                            3.13k    300ms    0.1%  95.8μs   42.8MiB    0.0%  14.0KiB
+            nonlocal                            17   6.34ms    0.0%   373μs    225KiB    0.0%  13.2KiB
+          Prepare extra bands                   17   81.3ms    0.0%  4.78ms   9.10MiB    0.0%   548KiB
+            DftHamiltonian multiplication       17   78.5ms    0.0%  4.62ms   8.96MiB    0.0%   540KiB
+              local                            629   71.3ms    0.0%   113μs   8.60MiB    0.0%  14.0KiB
+              nonlocal                          17   5.23ms    0.0%   307μs    225KiB    0.0%  13.2KiB
+        compute_δρ                              17    2.95s    0.7%   174ms   58.7MiB    0.0%  3.45MiB
+          symmetrize_ρ                          17   38.8ms    0.0%  2.28ms    902KiB    0.0%  53.1KiB
+        symmetrize_ρ                            17   12.3ms    0.0%   726μs    889KiB    0.0%  52.3KiB
+    apply_χ0_4P                                  2    7.96s    1.9%   3.98s    173MiB    0.1%  86.6MiB
+      mul_masked!                               72    1.19s    0.3%  16.5ms    158MiB    0.1%  2.20MiB
+        DftHamiltonian multiplication           72    1.14s    0.3%  15.9ms    156MiB    0.1%  2.17MiB
+          local                              11.3k    1.11s    0.3%  97.9μs    155MiB    0.1%  14.0KiB
+          nonlocal                              72   27.9ms    0.0%   388μs    952KiB    0.0%  13.2KiB
+      R_ldiv!                                   73   91.3ms    0.0%  1.25ms   1.22MiB    0.0%  17.1KiB
+      DftHamiltonian multiplication              2   35.2ms    0.0%  17.6ms   5.07MiB    0.0%  2.54MiB
+        local                                  368   34.1ms    0.0%  92.6μs   5.03MiB    0.0%  14.0KiB
+        nonlocal                                 2    845μs    0.0%   423μs   26.4KiB    0.0%  13.2KiB
+      Prepare extra bands                        2   9.53ms    0.0%  4.76ms   1.07MiB    0.0%   549KiB
+        DftHamiltonian multiplication            2   9.10ms    0.0%  4.55ms   1.05MiB    0.0%   540KiB
+          local                                 74   8.19ms    0.0%   111μs   1.01MiB    0.0%  14.0KiB
+          nonlocal                               2    649μs    0.0%   324μs   26.4KiB    0.0%  13.2KiB
+    apply_kernel                                 1    4.96s    1.2%   4.96s   2.14GiB    1.2%  2.14GiB
+    compute_δρ                                   1    190ms    0.0%   190ms   3.57MiB    0.0%  3.57MiB
+      symmetrize_ρ                               1   1.88ms    0.0%  1.88ms   53.5KiB    0.0%  53.5KiB
+  energy_hamiltonian                             2    9.18s    2.1%   4.59s   4.28GiB    2.4%  2.14GiB
+    ene_ops                                      2    9.18s    2.1%   4.59s   4.28GiB    2.4%  2.14GiB
+      ene_ops: xc                                2    9.04s    2.1%   4.52s   4.28GiB    2.4%  2.14GiB
+      ene_ops: nonlocal                          2    112ms    0.0%  55.9ms    159KiB    0.0%  79.7KiB
+      ene_ops: hartree                           2   10.1ms    0.0%  5.06ms    183KiB    0.0%  91.4KiB
+      ene_ops: local                             2   7.42ms    0.0%  3.71ms   45.0KiB    0.0%  22.5KiB
+      ene_ops: kinetic                           2   5.90ms    0.0%  2.95ms   74.0KiB    0.0%  37.0KiB
+  DftHamiltonian multiplication                  1    313ms    0.1%   313ms   10.3MiB    0.0%  10.3MiB
+    local                                      221    311ms    0.1%  1.41ms   10.2MiB    0.0%  47.4KiB
+    nonlocal                                     1   1.89ms    0.0%  1.89ms   86.8KiB    0.0%  86.8KiB
+  compute_density                                2    303ms    0.1%   151ms   8.22MiB    0.0%  4.11MiB
+    symmetrize_ρ                                 2   7.23ms    0.0%  3.62ms    185KiB    0.0%  92.7KiB
+  Instantiation AtomicNonlocal                   1   71.4ms    0.0%  71.4ms   13.6MiB    0.0%  13.6MiB
+  Instantiation Xc                               1   28.7ms    0.0%  28.7ms   19.8MiB    0.0%  19.8MiB
+  Instantiation AtomicLocal                      1   15.6ms    0.0%  15.6ms   39.0MiB    0.0%  39.0MiB
+  build_kpoints                                  1   8.65ms    0.0%  8.65ms   35.8MiB    0.0%  35.8MiB
+  Instantiation Ewald                            1   7.28ms    0.0%  7.28ms   7.03KiB    0.0%  7.03KiB
+    precomp: Ewald                               1   7.27ms    0.0%  7.27ms   5.55KiB    0.0%  5.55KiB
+  Instantiation Hartree                          1    223μs    0.0%   223μs   10.3KiB    0.0%  10.3KiB
+  Instantiation Kinetic                          1    194μs    0.0%   194μs   12.3KiB    0.0%  12.3KiB
+  Instantiation PspCorrection                    1   18.3μs    0.0%  18.3μs   1.12KiB    0.0%  1.12KiB
+  Instantiation Entropy                          1   1.23μs    0.0%  1.23μs     0.00B    0.0%    0.00B
+energy                                           1    3.98s    0.9%   3.98s   1.28GiB    0.7%  1.28GiB
+  energy: xc                                     1    2.69s    0.6%   2.69s   1.28GiB    0.7%  1.28GiB
+  ene_ops: nonlocal                              1    1.26s    0.3%   1.26s    352KiB    0.0%   352KiB
+  ene_ops: hartree                               1   16.2ms    0.0%  16.2ms    334KiB    0.0%   334KiB
+  ene_ops: kinetic                               1   11.7ms    0.0%  11.7ms   77.9KiB    0.0%  77.9KiB
+  ene_ops: local                                 1   4.30ms    0.0%  4.30ms   44.7KiB    0.0%  44.7KiB
+PlaneWaveBasis                                   2    661ms    0.2%   331ms    540MiB    0.3%   270MiB
+  Instantiation AtomicNonlocal                   2    360ms    0.1%   180ms   80.6MiB    0.0%  40.3MiB
+  Instantiation Xc                               2    120ms    0.0%  60.0ms   40.0MiB    0.0%  20.0MiB
+  build_kpoints                                  2   60.4ms    0.0%  30.2ms   71.5MiB    0.0%  35.8MiB
+  Instantiation AtomicLocal                      2   60.3ms    0.0%  30.1ms    232MiB    0.1%   116MiB
+  Instantiation Ewald                            2   44.3ms    0.0%  22.1ms   48.7KiB    0.0%  24.4KiB
+    precomp: Ewald                               2   44.3ms    0.0%  22.1ms   43.2KiB    0.0%  21.6KiB
+  Instantiation Hartree                          2    792μs    0.0%   396μs   34.7KiB    0.0%  17.4KiB
+  Instantiation Kinetic                          2    676μs    0.0%   338μs   52.8KiB    0.0%  26.4KiB
+  Instantiation PspCorrection                    2   42.9μs    0.0%  21.4μs   3.23KiB    0.0%  1.62KiB
+  Instantiation Entropy                          2   3.20μs    0.0%  1.60μs     0.00B    0.0%    0.00B
+compute_density                                  1    321ms    0.1%   321ms   8.70MiB    0.0%  8.70MiB
+  symmetrize_ρ                                   1   8.98ms    0.0%  8.98ms    293KiB    0.0%   293KiB
+symmetry_operations                              2   55.4ms    0.0%  27.7ms    814KiB    0.0%   407KiB
+  _check_symmetries                              2   1.13ms    0.0%   563μs    414KiB    0.0%   207KiB
+──────────────────────────────────────────────────────────────────────────────────────────────────────

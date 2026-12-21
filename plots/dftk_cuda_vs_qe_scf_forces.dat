@@ -1,0 +1,60 @@
+# DFTK vs QE timings per system
+# mode: scf_forces (DFTK = sum of t_scf + t_forces; QE = total PWSCF WALL time)
+# architecture system                   source                                      total_s
+DFTK         aluminium_primitive      CUDA/timings/GPU_1rank_1thread.csv            5.018
+DFTK         aluminium_supercell      CUDA/timings/GPU_1rank_1thread.csv            8.719
+DFTK         copt_primitive           CUDA/timings/GPU_1rank_1thread.csv           45.492
+DFTK         copt_supercell           CUDA/timings/GPU_1rank_1thread.csv            4.731
+DFTK         gaas_110_slab            CUDA/timings/GPU_1rank_1thread.csv           53.045
+DFTK         gold_111_slab            CUDA/timings/GPU_1rank_1thread.csv            8.790
+DFTK         hbn_primitive            CUDA/timings/GPU_1rank_1thread.csv            3.965
+DFTK         hbn_supercell            CUDA/timings/GPU_1rank_1thread.csv            6.166
+DFTK         iron_primitive           CUDA/timings/GPU_1rank_1thread.csv           10.661
+DFTK         iron_supercell           CUDA/timings/GPU_1rank_1thread.csv           24.660
+DFTK         mgo_primitive            CUDA/timings/GPU_1rank_1thread.csv            4.825
+DFTK         mgo_supercell            CUDA/timings/GPU_1rank_1thread.csv            4.847
+DFTK         mos2_primitive           CUDA/timings/GPU_1rank_1thread.csv            6.704
+DFTK         mos2_supercell           CUDA/timings/GPU_1rank_1thread.csv           40.311
+DFTK         silicon_primitive        CUDA/timings/GPU_1rank_1thread.csv            3.949
+DFTK         silicon_supercell        CUDA/timings/GPU_1rank_1thread.csv            2.949
+DFTK         zro2_primitive           CUDA/timings/GPU_1rank_1thread.csv            7.643
+DFTK         zro2_supercell           CUDA/timings/GPU_1rank_1thread.csv           19.392
+QE           aluminium_primitive      QE_comp/aluminium_primitive/pw_perf.out       1.490
+QE           aluminium_supercell      QE_comp/aluminium_supercell/pw_perf.out       3.530
+QE           copt_primitive           QE_comp/copt_primitive/pw_perf.out            9.680
+QE           copt_supercell           QE_comp/copt_supercell/pw_perf.out            2.530
+QE           gaas_110_slab            QE_comp/gaas_110_slab/pw_perf.out            48.470
+QE           gold_111_slab            QE_comp/gold_111_slab/pw_perf.out             6.560
+QE           hbn_primitive            QE_comp/hbn_primitive/pw_perf.out             1.210
+QE           hbn_supercell            QE_comp/hbn_supercell/pw_perf.out             5.890
+QE           iron_primitive           QE_comp/iron_primitive/pw_perf.out            2.880
+QE           iron_supercell           QE_comp/iron_supercell/pw_perf.out           12.940
+QE           mgo_primitive            QE_comp/mgo_primitive/pw_perf.out             1.690
+QE           mgo_supercell            QE_comp/mgo_supercell/pw_perf.out             2.770
+QE           mos2_primitive           QE_comp/mos2_primitive/pw_perf.out            1.780
+QE           mos2_supercell           QE_comp/mos2_supercell/pw_perf.out           22.450
+QE           silicon_primitive        QE_comp/silicon_primitive/pw_perf.out         1.740
+QE           silicon_supercell        QE_comp/silicon_supercell/pw_perf.out         1.890
+QE           zro2_primitive           QE_comp/zro2_primitive/pw_perf.out            2.390
+QE           zro2_supercell           QE_comp/zro2_supercell/pw_perf.out            7.780
+
+# speedup QE / DFTK per system (>1: DFTK is faster)
+# system                      qe/dftk
+aluminium_primitive            0.30
+aluminium_supercell            0.40
+copt_primitive                 0.21
+copt_supercell                 0.53
+gaas_110_slab                  0.91
+gold_111_slab                  0.75
+hbn_primitive                  0.31
+hbn_supercell                  0.96
+iron_primitive                 0.27
+iron_supercell                 0.52
+mgo_primitive                  0.35
+mgo_supercell                  0.57
+mos2_primitive                 0.27
+mos2_supercell                 0.56
+silicon_primitive              0.44
+silicon_supercell              0.64
+zro2_primitive                 0.31
+zro2_supercell                 0.40
